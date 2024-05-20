@@ -1,6 +1,6 @@
 TBD:
 
-Gradients problems?
+
 
 Figure indexing and imshow out
 
@@ -15,6 +15,8 @@ Scale error between 0 and 1.
 Average error.
 
 Done:
+Gradients problems?
+maybe as expected! See jupyter notebook.
 
 Adapt SSD to chi^2 by adding a 1/sigma in the square
 Probe parameter space of two parameters and see how chi^2 changes and find minimum (hopefully true value):
