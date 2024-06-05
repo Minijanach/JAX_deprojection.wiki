@@ -1,6 +1,10 @@
 TBD:
 
+normalization? ?
 
+try with gaussian  DONE
+
+implement surface brightness STILL NEEDS TO BE CHECKED
 
 
 
